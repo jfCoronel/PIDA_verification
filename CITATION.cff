@@ -9,7 +9,8 @@ type: software
 version: 1.0.0
 date-released: "2026-07-08"
 license: MIT
-repository-code: "https://github.com/jfCoronel/pida-verification"
+doi: 10.5281/zenodo.21260811
+repository-code: "https://github.com/jfCoronel/PIDA_verification"
 authors:
   - family-names: Pérez-Lombard
     given-names: L.

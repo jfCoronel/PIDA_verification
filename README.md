@@ -1,8 +1,6 @@
 # PIDA Verification
 
-[![DOI](https://zenodo.org/badge/DOI/PENDING.svg)](#)
-<!-- Replace the badge above with the real Zenodo DOI badge once the first
-     GitHub release has been archived (see "Getting a DOI" below). -->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21260811.svg)](https://doi.org/10.5281/zenodo.21260811)
 
 Reproducible numerical verification of the results reported in:
 
@@ -29,8 +27,8 @@ the manuscript:
 ## Setup
 
 ```bash
-git clone https://github.com/jfCoronel/pida-verification.git
-cd pida-verification
+git clone https://github.com/jfCoronel/PIDA_verification.git
+cd PIDA_verification
 uv sync
 ```
 
