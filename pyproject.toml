@@ -1,0 +1,20 @@
+[project]
+name = "pida-verification"
+version = "1.0.0"
+description = "Reproducible numerical verification of Path Integral Decomposition Analysis (PIDA)"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = [
+    "sympy>=1.13",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "matplotlib>=3.9",
+    "scipy>=1.14",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1",
+    "ipykernel>=6.29",
+]

@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software, please cite both the software itself
+  and the article it supports (see "preferred-citation" below).
+title: >-
+  PIDA Verification: reproducible numerical verification of
+  Path Integral Decomposition Analysis
+type: software
+version: 1.0.0
+date-released: "2026-07-08"
+license: MIT
+repository-code: "https://github.com/jfcoroneltoro/pida-verification"
+authors:
+  - family-names: Pérez-Lombard
+    given-names: L.
+    affiliation: >-
+      Grupo de Termotecnia, Escuela Superior de Ingenieros,
+      University of Seville, Spain
+    email: lpl@us.es
+  - family-names: López-Herrera
+    given-names: J.M.
+    affiliation: >-
+      Departamento de Ingeniería Aeroespacial y Mecánica de Fluidos,
+      ETSI, University of Seville, Spain
+  - family-names: Coronel
+    given-names: Juan F.
+    affiliation: >-
+      Grupo de Termotecnia, Escuela Superior de Ingenieros,
+      University of Seville, Spain
+  - family-names: González-Torres
+    given-names: M.
+    affiliation: >-
+      European Commission, Joint Research Centre, Directorate for
+      Energy, Transport and Climate, Italy
+preferred-citation:
+  type: article
+  status: preprint
+  title: >-
+    Path Integral Decomposition Analysis: a trajectory-based
+    interpretation of IDA methods
+  authors:
+    - family-names: Pérez-Lombard
+      given-names: L.
+    - family-names: López-Herrera
+      given-names: J.M.
+    - family-names: Coronel
+      given-names: Juan F.
+    - family-names: González-Torres
+      given-names: M.
+  notes: >-
+    Manuscript submitted for review. Update this entry with the
+    journal name, volume, pages and DOI once available.
