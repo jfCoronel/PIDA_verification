@@ -29,7 +29,7 @@ the manuscript:
 ## Setup
 
 ```bash
-git clone https://github.com/jfcoroneltoro/pida-verification.git
+git clone https://github.com/jfCoronel/pida-verification.git
 cd pida-verification
 uv sync
 ```
